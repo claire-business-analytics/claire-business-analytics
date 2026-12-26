@@ -38,7 +38,7 @@ I'm interested in exploring how **data and business strategy** can work together
 | Project | Description | Status |
 |---|---|---|
 | Business Performance Analysis | Analyzing business performance and identifying growth opportunities | 🚧 Coming soon |
-| Fintech Product Analytics | Analyzing transaction patterns and customer behavior | 🚧 Coming soon |
+| Fintech Product Analytics | Analyzing transaction patterns and customer behavior | In progress |
 | Customer Behavior Analysis | Exploring customer segmentation and retention | 🚧 Coming soon |
 
 ### 🎯 Currently Learning
